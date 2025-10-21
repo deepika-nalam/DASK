@@ -73,6 +73,6 @@ npm run test
 Open http://localhost:3000 to view the app in your browser.
 
 ## Author
-Made by Rajnish Raj
-### Connect on [LinkedIn](https://www.linkedin.com/in/rajnish-raj-9139602a4/)
+Made by Nalam Deepika
+### Connect on [LinkedIn](https://www.linkedin.com/in/nalamdeepika)
  
